@@ -1,3 +1,9 @@
+> **Archived: this fork is no longer maintained.**
+>
+> Upstream [cjpais/Handy](https://github.com/cjpais/Handy) (v0.10.3+) replaced `transcribe-rs` and `whisper-rs` with `transcribe-cpp` (GGUF/ggml) running natively on Apple Silicon Metal GPU across Whisper, Parakeet, and other models. Because upstream now includes faster native Apple Silicon GPU acceleration out of the box, without extra CoreML encoder downloads or first-run Neural Engine compiles, this CoreML fork is no longer needed.
+>
+> Use upstream [cjpais/Handy](https://github.com/cjpais/Handy) directly, or [anxkhn/hex](https://github.com/anxkhn/hex) for macOS 26+ Apple Speech (`SpeechAnalyzer`) live streaming on low-RAM Macs.
+
 # Handy (Apple Silicon Optimized Fork)
 
 [![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/invite/WVBeWsNXK4)
